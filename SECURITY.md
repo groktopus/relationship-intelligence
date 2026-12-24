@@ -1,5 +1,12 @@
 # Security reporting
 
+> [!IMPORTANT]
+> **<ins>NO BUG BOUNTY. NO MONETARY REWARDS.</ins>**
+>
+> This project does not pay bounties, rewards, tips, gratuities, or other
+> compensation for security disclosures. We appreciate responsible disclosures
+> and can offer public recognition, if desired.
+
 **GitHub Private vulnerability reporting is enabled** for this repository, verified October 23, 2026. No email reporting address is published.
 
 Sign in to GitHub and use [Report a vulnerability](https://github.com/groktopus/relationship-intelligence/security/advisories/new). You can also open the repository's [Security advisories](https://github.com/groktopus/relationship-intelligence/security/advisories) page and select **Report a vulnerability**. An unauthenticated visit redirects to GitHub sign-in and preserves the private-report destination.
